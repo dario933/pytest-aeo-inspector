@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pytest-aeo-inspector"
+version = "1.0.0"
+description = "Offline pytest checks for business names, locations and citation URLs in saved AI answers"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = ["pytest>=8"]
+authors = [{name = "Orion CMD LLC"}]
+keywords = ["pytest", "local SEO", "AI citations", "answer engine optimization", "agent evaluation"]
+classifiers = [
+    "Framework :: Pytest",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Software Development :: Testing",
+    "Development Status :: 5 - Production/Stable",
+]
+
+[project.urls]
+Homepage = "https://aeoinspector.com/for-agencies?utm_source=placement-2035"
+Repository = "https://github.com/dario933/pytest-aeo-inspector"
+Issues = "https://github.com/dario933/pytest-aeo-inspector/issues"
+
+[project.entry-points.pytest11]
+aeo_inspector = "pytest_aeo_inspector.plugin"
+
+[tool.setuptools.packages.find]
+where = ["src"]
